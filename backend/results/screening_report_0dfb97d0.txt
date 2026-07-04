@@ -1,0 +1,60 @@
+================================================================================
+RESUME SCREENING REPORT - FULL STACK DEVELOPER
+Total Candidates: 3
+Required Skills: 10
+================================================================================
+
+--------------------------------------------------------------------------------
+RANK #1: Name: Priya Singh
+Match Percentage: 40.0%
+Matched Skills (4/10):
+  + javascript
+  + html
+  + css
+  + java
+
+Unmatched Skills (6):
+  - python
+  - react
+  - fastapi
+  - restapi
+  - nodejs
+  - flutter
+
+--------------------------------------------------------------------------------
+RANK #2: Name: Ankit Verma
+Match Percentage: 20.0%
+Matched Skills (2/10):
+  + python
+  + java
+
+Unmatched Skills (8):
+  - react
+  - javascript
+  - html
+  - css
+  - fastapi
+  - restapi
+  - nodejs
+  - flutter
+
+--------------------------------------------------------------------------------
+RANK #3: Name: Rahul Sharma
+Match Percentage: 10.0%
+Matched Skills (1/10):
+  + python (mentioned 2 times)
+
+Unmatched Skills (9):
+  - react
+  - javascript
+  - html
+  - css
+  - fastapi
+  - restapi
+  - nodejs
+  - java
+  - flutter
+
+================================================================================
+END OF REPORT
+================================================================================

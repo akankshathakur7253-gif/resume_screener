@@ -1,0 +1,60 @@
+================================================================================
+RESUME SCREENING REPORT - WEB DEVELOPER
+Total Candidates: 3
+Required Skills: 10
+================================================================================
+
+--------------------------------------------------------------------------------
+RANK #1: Name: Ankit Verma
+Match Percentage: 70.0%
+Matched Skills (7/10):
+  + python
+  + aws
+  + docker
+  + sql
+  + git
+  + rest api (mentioned 2 times)
+  + linux
+
+Unmatched Skills (3):
+  - react
+  - machine learning
+  - agile
+
+--------------------------------------------------------------------------------
+RANK #2: Name: Rahul Sharma
+Match Percentage: 50.0%
+Matched Skills (5/10):
+  + python (mentioned 2 times)
+  + aws (mentioned 2 times)
+  + sql
+  + git
+  + machine learning (mentioned 2 times)
+
+Unmatched Skills (5):
+  - react
+  - docker
+  - rest api
+  - linux
+  - agile
+
+--------------------------------------------------------------------------------
+RANK #3: Name: Priya Singh
+Match Percentage: 0.0%
+Matched Skills (0/10):
+
+Unmatched Skills (10):
+  - python
+  - react
+  - aws
+  - docker
+  - sql
+  - git
+  - machine learning
+  - rest api
+  - linux
+  - agile
+
+================================================================================
+END OF REPORT
+================================================================================

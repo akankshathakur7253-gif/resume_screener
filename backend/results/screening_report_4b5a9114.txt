@@ -1,0 +1,60 @@
+================================================================================
+RESUME SCREENING REPORT - JUNIOR SOFTWARE DEVELOPER
+Total Candidates: 3
+Required Skills: 10
+================================================================================
+
+--------------------------------------------------------------------------------
+RANK #1: Name: Priya Singh
+Match Percentage: 30.0%
+Matched Skills (3/10):
+  + javascript
+  + html
+  + css
+
+Unmatched Skills (7):
+  - python
+  - futter
+  - fastapi
+  - git&gitub
+  - rest apis
+  - vs code
+  - problem solving
+
+--------------------------------------------------------------------------------
+RANK #2: Name: Rahul Sharma
+Match Percentage: 10.0%
+Matched Skills (1/10):
+  + python (mentioned 2 times)
+
+Unmatched Skills (9):
+  - javascript
+  - html
+  - css
+  - futter
+  - fastapi
+  - git&gitub
+  - rest apis
+  - vs code
+  - problem solving
+
+--------------------------------------------------------------------------------
+RANK #3: Name: Ankit Verma
+Match Percentage: 10.0%
+Matched Skills (1/10):
+  + python
+
+Unmatched Skills (9):
+  - javascript
+  - html
+  - css
+  - futter
+  - fastapi
+  - git&gitub
+  - rest apis
+  - vs code
+  - problem solving
+
+================================================================================
+END OF REPORT
+================================================================================
